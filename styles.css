@@ -1,0 +1,43 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f3f4fc;
+  text-align: center;
+}
+
+h1 {
+  color: #49359c;
+}
+
+form, .users {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 24px auto;
+  max-width: 800px;
+}
+
+input, select, button {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 16px;
+}
+
+input[type="number"] {
+  width: 80px;
+}
+
+button {
+  background-color: #6444ce;
+  color: white;
+  cursor: pointer;
+}
+
+h2 {
+  overflow-wrap: anywhere;
+}
+
+footer {
+  color: #68657c;
+}
